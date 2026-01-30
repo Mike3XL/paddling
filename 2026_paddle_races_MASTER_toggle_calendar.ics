@@ -1,0 +1,686 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2026 Paddle Races Master (PNW+CA+HI)//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:STANDARD
+DTSTART:19701101T020000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pnw-2026-001@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Wasabi Paddling Club Race — Time TBD
+LOCATION:Portland\, OR
+DESCRIPTION:Distance: 8 mi | Region: PNW | Start time TBD — check official site. | Official link: https://usasup.org/event-6463624
+URL:https://usasup.org/event-6463624
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-001@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Hanohano Ocean Challenge — Time TBD
+LOCATION:San Diego\, CA
+DESCRIPTION:Distance: 9 / 4.5 mi | Region: California | Start time TBD — check official site. | Official link: https://www.hanohanooceanchallenge.com
+URL:https://www.hanohanooceanchallenge.com
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-002@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Jericho Paddling Club Race — 10:30 AM
+LOCATION:Vancouver\, BC
+DESCRIPTION:Distance: 7 mi (approx) / 4 mi (approx) | Region: PNW | Official link: https://www.canadianoutrigger.ca/pnworca-cora-2026-winter-series-race-2-jericho-january-24-2026-vancouver-bc/
+URL:https://www.canadianoutrigger.ca/pnworca-cora-2026-winter-series-race-2-jericho-january-24-2026-vancouver-bc/
+DTSTART;TZID=America/Los_Angeles:20260124T103000
+DTEND;TZID=America/Los_Angeles:20260124T135400
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-004@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Mountain Home Canoe Club – Kalama — Time TBD
+LOCATION:Kalama\, WA
+DESCRIPTION:Distance: 6 mi | Region: PNW | Start time TBD — check official site. | Official link: https://pnworca.org/events/winter-series-race-3-hosted-by-mhcc/
+URL:https://pnworca.org/events/winter-series-race-3-hosted-by-mhcc/
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-003@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | La Conner — 9:15 AM
+LOCATION:La Conner\, WA
+DESCRIPTION:Distance: 7.5 mi (long) / shorter options | Region: PNW | Official link: https://www.soundrowers.org/race-schedule/la-conner/
+URL:https://www.soundrowers.org/race-schedule/la-conner/
+DTSTART;TZID=America/Los_Angeles:20260207T091500
+DTEND;TZID=America/Los_Angeles:20260207T124500
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-002@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | NAC Hal Rosoff Classic — Time TBD
+LOCATION:Newport Beach\, CA
+DESCRIPTION:Distance: 4 / 6 / 11 mi | Region: California | Start time TBD — check official site. | Official link: https://newportaquaticcenter.com/hal-rosoff-classic/
+URL:https://newportaquaticcenter.com/hal-rosoff-classic/
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-005@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Bellingham Bay Outrigger Paddlers — Time TBD
+LOCATION:Bellingham\, WA
+DESCRIPTION:Distance: 6 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-003@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Lanakila Classic — Time TBD
+LOCATION:Redondo Beach\, CA
+DESCRIPTION:Distance: 5 / 10 mi | Region: California | Start time TBD — check official site. | Official link: https://lanakilaoc.org
+URL:https://lanakilaoc.org
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-006@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | False Creek Racing Club — Time TBD
+LOCATION:Vancouver\, BC
+DESCRIPTION:Distance: 7.4 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-007@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Bellingham Rough Water — Time TBD
+LOCATION:Bellingham\, WA
+DESCRIPTION:Distance: 5/10 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-008@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Kai Ikaika OCC — Time TBD
+LOCATION:Portland\, OR
+DESCRIPTION:Distance: 6.2 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-009@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | St Paddles Day Hood Canal Race — Time TBD
+LOCATION:Union\, WA
+DESCRIPTION:Distance: 7 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-004@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Dana Ocean Challenge — Time TBD
+LOCATION:Dana Point\, CA
+DESCRIPTION:Distance: 5 / 10 mi | Region: California | Start time TBD — check official site. | Official link: https://danaoutrigger.com
+URL:https://danaoutrigger.com
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-010@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Sand Point OCC (Winter Series Championships) — Time TBD
+LOCATION:Seattle\, WA
+DESCRIPTION:Distance: 9/11 mi | Region: PNW | Start time TBD — check official site. | Official link: https://pnworca.org/events/winter-series-race-7/
+URL:https://pnworca.org/events/winter-series-race-7/
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-005@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Wild Buffalo Relay Race — Time TBD
+LOCATION:Avalon\, CA
+DESCRIPTION:Distance: 32 mi | Region: California | Start time TBD — check official site. | Official link: https://www.catalinaislandrowing.com/wild-buffalo-relay
+URL:https://www.catalinaislandrowing.com/wild-buffalo-relay
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-011@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Squaxin Island — Time TBD
+LOCATION:Olympia\, WA
+DESCRIPTION:Distance: 12.7 mi | Region: PNW | Start time TBD — check official site. | Official link: https://pnworca.org/events/squaxin-island/
+URL:https://pnworca.org/events/squaxin-island/
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hi-2026-001@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:HI | M2M (Maui to Molokai) — Time TBD
+LOCATION:Maui to Molokai\, HI
+DESCRIPTION:Distance: 26 mi | Region: Hawaii | Start time TBD — check official site. | Official link: https://www.m2molokai.com
+URL:https://www.m2molokai.com
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-012@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Gig Harbor Paddlers Cup — Time TBD
+LOCATION:Gig Harbor\, WA
+DESCRIPTION:Distance: 6/3 mi | Region: PNW | Start time TBD — check official site. | Official link: https://pnworca.org/events/gig-harbor-paddlers-cup/
+URL:https://pnworca.org/events/gig-harbor-paddlers-cup/
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-013@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Lake Whatcom Classic — Time TBD
+LOCATION:Bellingham\, WA
+DESCRIPTION:Distance: 5.5/12 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-014@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Commencement Bay — Time TBD
+LOCATION:Tacoma\, WA
+DESCRIPTION:Distance: 6 mi | Region: PNW | Start time TBD — check official site. | Official link: https://pnworca.org/events/commencement-bay/
+URL:https://pnworca.org/events/commencement-bay/
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-006@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | California River Quest — Time TBD
+LOCATION:Redding\, CA
+DESCRIPTION:Distance: 25–100 mi | Region: California | Start time TBD — check official site. | Official link: https://www.californiariverquest.com
+URL:https://www.californiariverquest.com
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-015@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Seventy48 — Time TBD
+LOCATION:Tacoma\, WA
+DESCRIPTION:Distance: 70 mi | Region: PNW | Start time TBD — check official site. | Official link: https://seventy48.org/
+URL:https://seventy48.org/
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260531
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-016@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Guano Rocks — Time TBD
+LOCATION:Wenatchee\, WA
+DESCRIPTION:Distance: 5.5 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-017@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Nch’i-Wanna Columbia River Race — Time TBD
+LOCATION:Stevenson\, WA
+DESCRIPTION:Distance: TBD | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-018@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Rat Island Regatta — Time TBD
+LOCATION:Rat Island\, WA
+DESCRIPTION:Distance: 2.9/7.8 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-007@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Tahoe Paddle Jam — Time TBD
+LOCATION:Carnelian Bay\, CA
+DESCRIPTION:Distance: 3 / 8 mi | Region: California | Start time TBD — check official site. | Official link: https://www.tahoepaddlejam.com
+URL:https://www.tahoepaddlejam.com
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-019@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Bremerton Bridges Tidal Race — Time TBD
+LOCATION:Bremerton\, WA
+DESCRIPTION:Distance: 5.5/11 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-020@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Waterman Small Boat Race — Time TBD
+LOCATION:Kelowna\, BC
+DESCRIPTION:Distance: 3/8.5 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-021@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | GCC Columbia River Race — Time TBD
+LOCATION:Cascade Locks\, OR
+DESCRIPTION:Distance: TBD | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-022@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Gorge Outrigger Race — Time TBD
+LOCATION:Stevenson\, WA
+DESCRIPTION:Distance: 9/12 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-023@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Gorge Downwind Champs — Time TBD
+LOCATION:Stevenson\, WA
+DESCRIPTION:Distance: 13.5 mi (typical) | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260719
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-024@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Budd Inlet — Time TBD
+LOCATION:Olympia\, WA
+DESCRIPTION:Distance: 3.5/7 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-025@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Elk River Challenge — Time TBD
+LOCATION:Aberdeen\, WA
+DESCRIPTION:Distance: 7 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-026@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Pacific Northwest Challenge — Time TBD
+LOCATION:Seattle\, WA
+DESCRIPTION:Distance: TBD | Region: PNW | Start time TBD — check official site. | Official link: https://pnworca.org/events/pacific-northwest-challenge-hosted-by-sail-sand-point/
+URL:https://pnworca.org/events/pacific-northwest-challenge-hosted-by-sail-sand-point/
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-008@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Tahoe Downwind Championships — Time TBD
+LOCATION:Carnelian Bay\, CA
+DESCRIPTION:Distance: 3 / 9 mi | Region: California | Start time TBD — check official site. | Official link: https://www.tahoedownwind.com
+URL:https://www.tahoedownwind.com
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-027@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Gorge Challenge — Time TBD
+LOCATION:Hood River\, OR
+DESCRIPTION:Distance: 8.5 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-028@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Round Shaw Row — Time TBD
+LOCATION:Shaw Island\, WA
+DESCRIPTION:Distance: 14 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-029@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Da Grind — Time TBD
+LOCATION:Seattle\, WA
+DESCRIPTION:Distance: 4/12 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-030@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Bainbridge Island Marathon — Time TBD
+LOCATION:Bainbridge\, WA
+DESCRIPTION:Distance: 12/26 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-009@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Tahoe Cup Lake Crossing — Time TBD
+LOCATION:Carnelian Bay\, CA
+DESCRIPTION:Distance: 22 mi | Region: California | Start time TBD — check official site. | Official link: https://www.tahoecup.com
+URL:https://www.tahoecup.com
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-031@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Narrows Challenge — Time TBD
+LOCATION:Gig Harbor\, WA
+DESCRIPTION:Distance: 6/12 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-032@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Lake Samish Salmon Row — Time TBD
+LOCATION:Bellingham\, WA
+DESCRIPTION:Distance: 6 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-033@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Hobuck Coastal Surf Race — Time TBD
+LOCATION:Neah Bay\, WA
+DESCRIPTION:Distance: 5.5 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-010@chatgpt
+DTSTAMP:20260130T061254Z
+SUMMARY:CA | Pillar Point Paddle Battle — Time TBD
+LOCATION:Half Moon Bay\, CA
+DESCRIPTION:Distance: 5 / 10 mi | Region: California | Start time TBD — check official site. | Official link: https://www.pillarpointpaddlebattle.com
+URL:https://www.pillarpointpaddlebattle.com
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-034@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Mercer Island Sausage Pull — Time TBD
+LOCATION:Seattle\, WA
+DESCRIPTION:Distance: 6.5/14.3 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pnw-2026-035@chatgpt
+DTSTAMP:20260130T060024Z
+SUMMARY:PNW | Port Angeles Coastal Endurance Regatta — Time TBD
+LOCATION:Port Angeles\, WA
+DESCRIPTION:Distance: 7 mi | Region: PNW | Start time TBD — check official site.
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
